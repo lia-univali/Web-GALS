@@ -7,9 +7,6 @@ transformações recursivas.
 > [!WARNING]
 > A biblioteca não tem suporte a Delphi.
 
-> [!WARNING]
-> A API esta sujeita a mudar até novembro de 2026.
-
 ## Árvore abstrata
 
 Tradicionalmente o processamento semântico e geração de código feito por um compilador

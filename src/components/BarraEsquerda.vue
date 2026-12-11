@@ -465,7 +465,7 @@ export default defineComponent({
         <hr />
 
         <div class="container__developers">
-          <h4>Versão Web - 2.0<br />(v. 2026.XX.XX)</h4>
+          <h4>Versão Web - 2.0<br />(v. 2026.12.10)</h4>
 
           <p>
             <em>Desenvolvedor</em><br />
